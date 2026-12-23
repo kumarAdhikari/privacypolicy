@@ -1,221 +1,1133 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Privacy Policy · KNR RepLog</title>
-    <meta
-      name="description"
-      content="Privacy Policy for KNR RepLog, owned and operated by ESSORELEGANT VENTURES LLC."
-    />
-    <style>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#0055ff" />
+  <meta
+    name="description"
+    content="Learn how KNR RepLog protects your privacy, stores your workout data locally, and secures your encrypted backups."
+  />
+
+  <title>Privacy Policy | KNR RepLog</title>
+
+  <style>
+    :root {
+      color-scheme: light dark;
+
+      --background: #f5f7fc;
+      --surface: #ffffff;
+      --surface-secondary: #f7f9ff;
+      --text: #141824;
+      --secondary: #515b70;
+      --accent: #0052ec;
+      --accent-soft: #edf3ff;
+      --border: #e3e8f2;
+      --success: #13783b;
+      --success-bg: #eaf8ef;
+      --shadow: 0 8px 40px rgba(25, 48, 103, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      scroll-padding-top: 24px;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display",
+        "SF Pro Text", "Segoe UI", sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      width: min(100% - 40px, 820px);
+      margin: 0 auto;
+      padding: 56px 0 48px;
+    }
+
+    /* Branding */
+
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .app-icon {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      width: 82px;
+      height: 82px;
+      flex-shrink: 0;
+      border-radius: 20px;
+      background: linear-gradient(150deg, #1673ff, #0048ed);
+      box-shadow:
+        0 8px 20px rgba(0, 82, 236, 0.2),
+        inset 0 1px 2px rgba(255, 255, 255, 0.25);
+      color: #ffffff;
+      overflow: hidden;
+    }
+
+    .icon-text {
+      font-size: 27px;
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: -1.7px;
+    }
+
+    /* CSS-only dumbbell */
+
+    .dumbbell {
+      position: relative;
+      width: 36px;
+      height: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .dumbbell-bar {
+      width: 32px;
+      height: 3px;
+      background: #ffffff;
+      border-radius: 3px;
+    }
+
+    .dumbbell::before,
+    .dumbbell::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      width: 5px;
+      height: 15px;
+      border-radius: 2px;
+      background: #ffffff;
+    }
+
+    .dumbbell::before {
+      left: 5px;
+      box-shadow: -4px 0 0 -1px #ffffff;
+    }
+
+    .dumbbell::after {
+      right: 5px;
+      box-shadow: 4px 0 0 -1px #ffffff;
+    }
+
+    .brand-name {
+      margin: 0;
+      font-size: 32px;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -1.5px;
+    }
+
+    .brand-name span {
+      color: var(--accent);
+    }
+
+    .brand-tagline {
+      margin: 5px 0 0;
+      color: var(--secondary);
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.4;
+    }
+
+    /* Main policy card */
+
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      padding: 48px;
+      box-shadow: var(--shadow);
+    }
+
+    header {
+      margin-bottom: 32px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      margin-bottom: 16px;
+      border-radius: 100px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+
+    .lock {
+      position: relative;
+      width: 11px;
+      height: 9px;
+      margin-top: 4px;
+      border-radius: 2px;
+      background: currentColor;
+    }
+
+    .lock::before {
+      content: "";
+      position: absolute;
+      left: 2px;
+      top: -6px;
+      width: 7px;
+      height: 8px;
+      border: 2px solid currentColor;
+      border-bottom: 0;
+      border-radius: 6px 6px 0 0;
+      box-sizing: border-box;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(32px, 6vw, 44px);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -1.8px;
+    }
+
+    .effective-date {
+      margin: 10px 0 24px;
+      color: var(--secondary);
+      font-size: 15px;
+    }
+
+    .intro {
+      font-size: 18px;
+      color: var(--secondary);
+    }
+
+    p {
+      margin: 0 0 16px;
+    }
+
+    strong {
+      font-weight: 650;
+      color: var(--text);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+      overflow-wrap: anywhere;
+    }
+
+    a:hover {
+      text-decoration-thickness: 2px;
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 4px;
+      border-radius: 4px;
+    }
+
+    /* Privacy summary */
+
+    .summary {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      padding: 22px;
+      margin: 30px 0 36px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: var(--surface-secondary);
+    }
+
+    .summary-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    .check {
+      position: relative;
+      display: inline-block;
+      width: 23px;
+      height: 23px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      background: var(--success-bg);
+    }
+
+    .check::after {
+      content: "";
+      position: absolute;
+      left: 8px;
+      top: 5px;
+      width: 5px;
+      height: 9px;
+      border: solid var(--success);
+      border-width: 0 2px 2px 0;
+      transform: rotate(45deg);
+    }
+
+    /* Policy sections */
+
+    section {
+      padding: 30px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      padding-bottom: 0;
+    }
+
+    section > :last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin: 0 0 18px;
+      font-size: 21px;
+      font-weight: 700;
+      line-height: 1.4;
+      letter-spacing: -0.5px;
+    }
+
+    .number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 32px;
+      height: 32px;
+      flex-shrink: 0;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 24px 0 8px;
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    section p,
+    li {
+      color: var(--secondary);
+    }
+
+    ul {
+      margin: 12px 0 20px;
+      padding-left: 24px;
+    }
+
+    li {
+      margin: 7px 0;
+      padding-left: 4px;
+    }
+
+    li::marker {
+      color: var(--accent);
+    }
+
+    .notice {
+      padding: 18px 20px;
+      margin: 20px 0;
+      border-left: 3px solid var(--accent);
+      border-radius: 0 12px 12px 0;
+      background: var(--accent-soft);
+      font-size: 15px;
+    }
+
+    .notice p {
+      margin: 0;
+      color: var(--text);
+    }
+
+    /* Contact */
+
+    .contact-card {
+      padding: 24px;
+      margin-top: 18px;
+      background: var(--surface-secondary);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+
+    .contact-card p {
+      margin-bottom: 6px;
+    }
+
+    .contact-card a {
+      display: inline-block;
+      margin-top: 4px;
+      font-weight: 600;
+      font-size: 16px;
+    }
+
+    footer {
+      padding: 28px 12px 0;
+      color: var(--secondary);
+      text-align: center;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    footer p {
+      margin: 0;
+    }
+
+    /* Dark mode */
+
+    @media (prefers-color-scheme: dark) {
       :root {
-        color-scheme: light;
-        --bg: #f6f4ef;
-        --card: #ffffff;
-        --text: #1c1a17;
-        --muted: #5c574f;
-        --line: #e4dfd4;
-        --accent: #1f4d3a;
-        --link: #1a5f8a;
+        --background: #0c0e14;
+        --surface: #161922;
+        --surface-secondary: #1d2230;
+        --text: #f3f5fb;
+        --secondary: #b6bfd2;
+        --accent: #83b1ff;
+        --accent-soft: #1b2d4c;
+        --border: #2a3040;
+        --success: #76e49a;
+        --success-bg: #173b29;
+        --shadow: 0 8px 40px rgba(0, 0, 0, 0.15);
       }
+    }
 
-      * {
-        box-sizing: border-box;
-      }
+    /* Mobile layout */
 
-      body {
-        margin: 0;
-        font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-        background: var(--bg);
-        color: var(--text);
-        line-height: 1.65;
-      }
-
+    @media (max-width: 640px) {
       main {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 20px 72px;
+        width: min(100% - 24px, 820px);
+        padding: 32px 0;
       }
 
       article {
-        background: var(--card);
-        border: 1px solid var(--line);
-        border-radius: 16px;
-        padding: 40px 36px;
-        box-shadow: 0 10px 30px rgba(28, 26, 23, 0.05);
+        padding: 28px 22px;
+        border-radius: 22px;
       }
 
-      h1 {
-        margin: 0 0 8px;
-        font-size: 2.1rem;
-        line-height: 1.2;
-        letter-spacing: -0.02em;
+      .brand {
+        gap: 12px;
+        margin-bottom: 28px;
       }
 
-      .app-name {
-        margin: 0;
-        font-size: 1.15rem;
-        font-weight: 700;
-        color: var(--accent);
+      .app-icon {
+        width: 68px;
+        height: 68px;
+        border-radius: 17px;
+        gap: 3px;
       }
 
-      .effective {
-        margin: 4px 0 28px;
-        color: var(--muted);
-        font-size: 0.98rem;
+      .icon-text {
+        font-size: 23px;
+      }
+
+      .dumbbell {
+        transform: scale(0.85);
+      }
+
+      .brand-name {
+        font-size: 28px;
+      }
+
+      .brand-tagline {
+        font-size: 13px;
+      }
+
+      .summary {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding: 18px;
       }
 
       h2 {
-        margin: 32px 0 10px;
-        font-size: 1.2rem;
-        line-height: 1.3;
+        font-size: 19px;
+        gap: 10px;
       }
 
-      p {
-        margin: 0 0 14px;
+      .intro {
+        font-size: 17px;
       }
 
-      a {
-        color: var(--link);
+      section {
+        padding: 26px 0;
       }
 
-      hr {
-        border: 0;
-        border-top: 1px solid var(--line);
-        margin: 32px 0 18px;
+      .contact-card {
+        padding: 18px;
+      }
+    }
+
+    @media print {
+      :root {
+        --background: white;
+        --surface: white;
+        --text: black;
+        --secondary: #333333;
+        --accent: #0044bb;
+        --border: #dddddd;
       }
 
-      footer {
-        color: var(--muted);
-        font-size: 0.95rem;
+      main {
+        width: 100%;
+        padding: 0;
       }
 
-      @media (max-width: 640px) {
-        main {
-          padding: 20px 12px 40px;
-        }
-
-        article {
-          padding: 28px 20px;
-        }
-
-        h1 {
-          font-size: 1.75rem;
-        }
+      article {
+        padding: 0;
+        border: none;
+        box-shadow: none;
       }
-    </style>
-  </head>
-  <body>
-    <main>
-      <article>
+
+      h2,
+      h3 {
+        break-after: avoid;
+      }
+
+      .summary,
+      .contact-card,
+      .notice {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+
+    <!-- KNR RepLog branding -->
+
+    <div class="brand">
+      <div class="app-icon" aria-hidden="true">
+        <span class="icon-text">KNR</span>
+        <div class="dumbbell">
+          <span class="dumbbell-bar"></span>
+        </div>
+      </div>
+
+      <div>
+        <p class="brand-name">
+          <span style="color: var(--text)">KNR Rep</span><span>Log</span>
+        </p>
+        <p class="brand-tagline">Your workout. Your progress.</p>
+      </div>
+    </div>
+
+    <article>
+      <header>
+        <div class="eyebrow">
+          <span class="lock" aria-hidden="true"></span>
+          Privacy &amp; Security
+        </div>
+
         <h1>Privacy Policy</h1>
-        <p class="app-name">KNR RepLog</p>
-        <p class="effective">Effective Date: December 23, 2026</p>
 
-        <p>
-          KNR RepLog is owned and operated by ESSORELEGANT VENTURES LLC. We
-          respect your privacy and are committed to keeping your personal
-          information private and under your control.
+        <p class="effective-date">
+          Effective December 23, 2026
         </p>
 
-        <h2>1. Data Collection</h2>
-        <p>
-          KNR RepLog does not collect, sell, or track your personal information.
-          We do not require account registration, use third-party advertising or
-          analytics services, or transmit your workout information to our
-          servers.
+        <p class="intro">
+          KNR RepLog helps you record workouts, track your strength,
+          and monitor your fitness progress while keeping your personal
+          information under your control.
         </p>
 
-        <h2>2. Local Data Storage</h2>
         <p>
-          All information you enter into the app, including your name, profile
-          photo, workout history, exercise records, body weight, goals, and
-          preferences, is stored locally on your device.
+          KNR RepLog is owned and operated by
+          <strong>ESSORELEGANT VENTURES LLC</strong>.
+          This Privacy Policy explains how the app handles your
+          information, how backups work, and the choices available to you.
         </p>
+      </header>
+
+      <div class="summary" aria-label="Privacy highlights">
+        <div class="summary-item">
+          <span class="check" aria-hidden="true"></span>
+          No account required
+        </div>
+
+        <div class="summary-item">
+          <span class="check" aria-hidden="true"></span>
+          No advertising or tracking
+        </div>
+
+        <div class="summary-item">
+          <span class="check" aria-hidden="true"></span>
+          Local data storage
+        </div>
+
+        <div class="summary-item">
+          <span class="check" aria-hidden="true"></span>
+          Encrypted backup exports
+        </div>
+      </div>
+
+      <section>
+        <h2>
+          <span class="number" aria-hidden="true">01</span>
+          Information We Collect
+        </h2>
+
         <p>
-          This information is used solely to provide the app's functionality. We
-          do not have access to your locally stored data.
+          KNR RepLog does not automatically collect your personal
+          information or transmit your workout records to servers
+          operated by ESSORELEGANT VENTURES LLC.
         </p>
 
-        <h2>3. iCloud Backup</h2>
         <p>
-          Where available, KNR RepLog offers optional iCloud backup to help you
-          protect and restore your data.
-        </p>
-        <p>
-          If enabled, your backup is stored in your personal iCloud account and
-          is subject to
-          <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>
-          and applicable iCloud terms.
-        </p>
-        <p>ESSORELEGANT VENTURES LLC does not access your private iCloud backups.</p>
-        <p>You can disable iCloud backup at any time.</p>
-
-        <h2>4. Device Permissions</h2>
-        <p>
-          The app may request permission to access selected photos for profile
-          customization or send local notifications for workout reminders.
-        </p>
-        <p>
-          These permissions are optional and can be managed through your device
-          settings.
+          You can use the app without creating an account, providing
+          an email address, or signing in.
         </p>
 
-        <h2>5. Data Sharing and Tracking</h2>
-        <p>
-          We do not sell, rent, or share your personal information for
-          advertising, marketing, or analytics purposes.
-        </p>
-        <p>KNR RepLog does not track your activity across other apps or websites.</p>
+        <p>We do not use:</p>
 
-        <h2>6. Data Retention and Deletion</h2>
-        <p>
-          Your locally stored data remains on your device until you choose to
-          delete it or remove the application.
-        </p>
-        <p>
-          Existing iCloud backups or manually exported backup files may remain
-          until you delete them separately.
-        </p>
-        <p>You retain control over your workout records and personal information.</p>
+        <ul>
+          <li>Third-party advertising networks</li>
+          <li>Third-party analytics SDKs</li>
+          <li>Cross-app or cross-website tracking technologies</li>
+          <li>Advertising identifiers for profiling or marketing</li>
+          <li>External authentication services</li>
+        </ul>
 
-        <h2>7. Customer Support</h2>
         <p>
-          If you voluntarily contact us by email, we may receive your email
-          address and any information you choose to provide.
+          We do not sell, rent, or trade your personal information.
         </p>
+      </section>
+
+      <section>
+        <h2>
+          <span class="number" aria-hidden="true">02</span>
+          Information Stored on Your Device
+        </h2>
+
         <p>
-          This information is used solely to respond to your inquiry and provide
-          customer support.
+          KNR RepLog stores the information you enter locally on your
+          device using Apple's native storage technologies.
         </p>
 
-        <h2>8. Changes to This Privacy Policy</h2>
         <p>
-          We may update this Privacy Policy from time to time to reflect changes
-          in the app or applicable legal requirements.
-        </p>
-        <p>
-          Any updates will be published on this page with a revised effective
-          date.
+          Depending on the features you choose to use, this information
+          may include:
         </p>
 
-        <h2>9. Contact Us</h2>
+        <ul>
+          <li>Your display name and optional profile photo</li>
+          <li>Workout schedules and training preferences</li>
+          <li>Exercise names, equipment types, and custom exercises</li>
+          <li>Workout dates, training history, and exercise notes</li>
+          <li>Recorded weights, repetitions, and sets</li>
+          <li>Body weight measurements and fitness goals</li>
+          <li>Workout templates and exercise configurations</li>
+          <li>Notification preferences and application settings</li>
+        </ul>
+
         <p>
-          If you have any questions or concerns regarding this Privacy Policy,
-          please contact us:
-        </p>
-        <p><strong>ESSORELEGANT VENTURES LLC</strong></p>
-        <p>
-          Email:
-          <a href="mailto:support@essorelegantventuresllc.com"
-            >support@essorelegantventuresllc.com</a
-          >
+          The app uses this information to provide workout suggestions,
+          display previous performance, calculate progress, generate
+          charts, and personalize your experience.
         </p>
 
-        <hr />
-        <footer>© 2026 ESSORELEGANT VENTURES LLC. All rights reserved.</footer>
-      </article>
-    </main>
-  </body>
+        <p>
+          These calculations take place on your device.
+          ESSORELEGANT VENTURES LLC does not have access to your
+          locally stored workout records through the app.
+        </p>
+      </section>
+
+      <section>
+        <h2>
+          <span class="number" aria-hidden="true">03</span>
+          Backup and Restoration
+        </h2>
+
+        <p>
+          KNR RepLog provides optional, manual backup and restoration
+          features through the
+          <strong>Settings &rarr; Backup &amp; Restore</strong>
+          section of the app.
+        </p>
+
+        <h3>Manual backup exports</h3>
+
+        <p>
+          You can create an encrypted backup of your RepLog data and
+          choose where to save it using Apple's Files interface.
+        </p>
+
+        <p>Available destinations may include:</p>
+
+        <ul>
+          <li>On My iPhone</li>
+          <li>iCloud Drive</li>
+          <li>Other compatible file storage providers you have configured</li>
+        </ul>
+
+        <p>
+          You decide when to create a backup and where to store it.
+          KNR RepLog does not automatically upload your workout database
+          to a developer-operated server or continuously synchronize
+          your workouts between devices.
+        </p>
+
+        <h3>Backup encryption</h3>
+
+        <p>
+          Newly created backup files are encrypted using
+          <strong>AES-256-GCM</strong> through Apple's CryptoKit
+          framework. This encryption helps protect the confidentiality
+          and integrity of your exported information.
+        </p>
+
+        <p>
+          Encryption keys are stored using Apple Keychain.
+          KNR RepLog does not require you to create or remember a
+          separate backup password.
+        </p>
+
+        <p>
+          ESSORELEGANT VENTURES LLC does not receive or maintain a
+          copy of your backup encryption keys.
+        </p>
+
+        <h3>Restoring a backup</h3>
+
+        <p>
+          You can select an existing backup file and review its
+          contents before confirming restoration. The app validates
+          the backup before applying it to your local data.
+        </p>
+
+        <p>
+          When replacing existing records, the app creates a local
+          recovery copy to help protect against accidental data loss.
+        </p>
+
+        <div class="notice">
+          <p>
+            <strong>Previous backup files:</strong>
+            Older backup files created before encryption was introduced
+            may contain unencrypted personal information. Existing
+            files are not automatically converted. We recommend
+            creating a new encrypted backup and keeping older files
+            in a secure location until recovery has been verified.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>
+          <span class="number" aria-hidden="true">04</span>
+          iCloud Drive and Apple Keychain
+        </h2>
+
+        <h3>iCloud Drive</h3>
+
+        <p>
+          If you choose to save a backup to iCloud Drive, Apple manages
+          the storage and transfer of that file through your personal
+          Apple Account.
+        </p>
+
+        <p>
+          Saving a file to iCloud Drive is optional. You can continue
+          using KNR RepLog's core workout tracking features without
+          an internet connection or an iCloud account.
+        </p>
+
+        <h3>iCloud Passwords &amp; Keychain</h3>
+
+        <p>
+          KNR RepLog uses synchronizable Apple Keychain items to
+          support encrypted backup recovery across compatible devices.
+          When iCloud Passwords &amp; Keychain is enabled, Apple may
+          synchronize your backup encryption keys across your
+          authorized devices.
+        </p>
+
+        <p>
+          To restore an encrypted backup on another iPhone, you may
+          need to:
+        </p>
+
+        <ul>
+          <li>Use the same Apple Account on both devices.</li>
+          <li>Enable iCloud Passwords &amp; Keychain.</li>
+          <li>Complete any security verification requested by Apple.</li>
+          <li>Allow sufficient time for Keychain synchronization.</li>
+          <li>Use a compatible version of KNR RepLog.</li>
+        </ul>
+
+        <div class="notice">
+          <p>
+            <strong>Important:</strong>
+            If the required encryption key becomes unavailable, an
+            encrypted backup may be unrecoverable. Verify that your
+            backup opens successfully on your new device before
+            erasing or replacing your original device.
+          </p>
+        </div>
+
+        <p>
+          Apple may also include application data in system-level
+          device backups according to your device and iCloud settings.
+          These backups are managed independently by Apple.
+        </p>
+
+        <p>
+          Apple's services are governed by
+          <a href="https://www.apple.com/legal/privacy/">
+            Apple's Privacy Policy</a>
+          and applicable service terms.
+          You can learn more about
+          <a href="https://support.apple.com/en-us/109016">
+            iCloud Passwords &amp; Keychain</a>
+          through Apple Support.
+        </p>
+      </section>
+
+      <section>
+        <h2>
+          <span class="number" aria-hidden="true">05</span>
+          Device Permissions
+        </h2>
+
+        <p>
+          KNR RepLog uses optional device features to provide
+          functionality you choose to enable.
+        </p>
+
+        <h3>Photos</h3>
+
+        <p>
+          You may select a photo using Apple's system photo picker
+          to personalize your profile. The app receives the image
+          you select without requiring full access to your photo library.
+        </p>
+
+        <p>
+          Your selected profile photo is stored locally and may be
+          included in backups you create.
+        </p>
+
+        <h3>Notifications</h3>
+
+        <p>
+          With your permission, KNR RepLog can schedule local
+          notifications for workout reminders and other enabled
+          fitness reminders.
+        </p>
+
+        <p>
+          You can disable these notifications through the app or
+          your device's notification settings at any time.
+        </p>
+
+        <h3>Files</h3>
+
+        <p>
+          The app uses Apple's system file picker to let you select
+          backup files and storage destinations during export and
+          restoration.
+        </p>
+
+        <p>
+          These features are optional. Declining optional permissions
+          does not prevent you from recording workouts.
+        </p>
+      </section>
+
+      <section>
+        <h2>
+          <span class="number" aria-hidden="true">06</span>
+          Fitness and Health Information
+        </h2>
+
+        <p>
+          KNR RepLog allows you to manually record fitness-related
+          information, including exercise performance, body weight,
+          and personal fitness goals.
+        </p>
+
+        <p>
+          This information is used to provide personal workout
+          tracking, progress summaries, and historical comparisons
+          within the app.
+        </p>
+
+        <p>
+          KNR RepLog does not access Apple Health or HealthKit data
+          in the current version.
+        </p>
+
+        <p>
+          We do not use your fitness information for advertising,
+          marketing, insurance decisions, or commercial profiling.
+        </p>
+
+        <p>
+          KNR RepLog is designed for personal fitness tracking and
+          does not provide medical diagnosis, treatment, or
+          professional medical advice.
+        </p>
+      </section>
+
+      <section>
+        <h2>
+          <span class="number" aria-hidden="true">07</span>
+          Data Sharing and Third-Party Services
+        </h2>
+
+        <p>
+          KNR RepLog does not automatically share your workout
+          information with advertisers, data brokers, social networks,
+          or external analytics providers.
+        </p>
+
+        <p>
+          If you choose to export or share a backup, progress summary,
+          or other information using Apple's sharing interface, the
+          selected destination receives the information you choose
+          to share.
+        </p>
+
+        <p>
+          You are responsible for selecting trusted recipients and
+          storage destinations. Third-party applications and storage
+          providers handle information according to their own privacy
+          policies and terms.
+        </p>
+
+        <p>
+          We recommend reviewing those policies before sharing
+          personal or fitness-related information.
+        </p>
+      </section>
+
+      <section>
+        <h2>
+          <span class="number" aria-hidden="true">08</span>
+          Data Retention and Deletion
+        </h2>
+
+        <p>
+          Your primary workout database remains stored locally on
+          your device while you use KNR RepLog.
+        </p>
+
+        <p>
+          You can manage and delete supported records through the
+          app's available editing and deletion features.
+        </p>
+
+        <p>
+          To remove the app's local data from your device, you may
+          delete the application using the
+          <strong>Delete App</strong> option in iOS.
+        </p>
+
+        <p>
+          Certain information may remain separately, including:
+        </p>
+
+        <ul>
+          <li>Backup files saved to Files or iCloud Drive</li>
+          <li>Copies stored with third-party storage providers</li>
+          <li>Information you have voluntarily shared with others</li>
+          <li>Apple-managed device backups</li>
+          <li>Encryption keys retained by Apple Keychain</li>
+        </ul>
+
+        <p>
+          Local recovery copies and previous database versions may
+          also remain within the app's private storage to support
+          safe restoration while the app is installed.
+        </p>
+
+        <p>
+          Deleting the application does not automatically delete
+          independently exported backup files. You must remove those
+          files separately from their storage destinations if you no
+          longer wish to retain them.
+        </p>
+
+        <p>
+          Because we do not maintain a central database of your
+          workout information, we cannot remotely retrieve, modify,
+          or delete your locally stored workout records.
+        </p>
+      </section>
+
+      <section>
+        <h2>
+          <span class="number" aria-hidden="true">09</span>
+          Data Security
+        </h2>
+
+        <p>
+          KNR RepLog uses native Apple technologies and security
+          features to help protect your information, including:
+        </p>
+
+        <ul>
+          <li>Application sandboxing provided by iOS</li>
+          <li>Local storage using SwiftData</li>
+          <li>Apple Keychain for backup encryption keys</li>
+          <li>AES-256-GCM encryption for new backup exports</li>
+          <li>Backup integrity and validation checks</li>
+          <li>Local recovery protection during data restoration</li>
+        </ul>
+
+        <p>
+          We encourage you to protect your device with a passcode,
+          Face ID, or Touch ID, keep your operating system updated,
+          and store your backup files in trusted locations.
+        </p>
+
+        <p>
+          No method of electronic storage or transmission can
+          guarantee absolute security.
+        </p>
+      </section>
+
+      <section>
+        <h2>
+          <span class="number" aria-hidden="true">10</span>
+          Customer Support
+        </h2>
+
+        <p>
+          If you voluntarily contact us by email, we may receive
+          your email address, name, message, and any attachments or
+          other information you choose to provide.
+        </p>
+
+        <p>
+          We use this information to respond to your inquiry,
+          troubleshoot reported issues, and provide customer support.
+        </p>
+
+        <p>
+          Please avoid sending sensitive fitness information,
+          personal backup files, passwords, or encryption keys
+          when requesting assistance.
+        </p>
+
+        <p>
+          You may contact us to request access to, correction of,
+          or deletion of information you have provided directly
+          to our support team, subject to applicable legal
+          requirements.
+        </p>
+      </section>
+
+      <section>
+        <h2>
+          <span class="number" aria-hidden="true">11</span>
+          Website Privacy
+        </h2>
+
+        <p>
+          This privacy policy website is hosted using GitHub Pages.
+          The website does not include advertising, tracking pixels,
+          third-party analytics scripts, or external font services.
+        </p>
+
+        <p>
+          GitHub may collect technical information, including IP
+          addresses, when you visit this website for security and
+          operational purposes.
+        </p>
+
+        <p>
+          For more information, please review the
+          <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">
+            GitHub Privacy Statement</a>.
+        </p>
+      </section>
+
+      <section>
+        <h2>
+          <span class="number" aria-hidden="true">12</span>
+          Changes to This Privacy Policy
+        </h2>
+
+        <p>
+          We may update this Privacy Policy from time to time to
+          reflect changes in KNR RepLog, its features, our privacy
+          practices, or applicable legal requirements.
+        </p>
+
+        <p>
+          Any updates will be published on this page with a revised
+          effective date.
+        </p>
+
+        <p>
+          We encourage you to review this page periodically to stay
+          informed about how your information is handled.
+        </p>
+      </section>
+
+      <section>
+        <h2>
+          <span class="number" aria-hidden="true">13</span>
+          Contact Us
+        </h2>
+
+        <p>
+          If you have any questions about this Privacy Policy,
+          your privacy choices, or how KNR RepLog handles your
+          information, please contact us.
+        </p>
+
+        <div class="contact-card">
+          <p><strong>ESSORELEGANT VENTURES LLC</strong></p>
+          <p>KNR RepLog — Privacy &amp; Support</p>
+
+          <a href="mailto:support@essorelegantventuresllc.com">
+            support@essorelegantventuresllc.com
+          </a>
+        </div>
+      </section>
+
+    </article>
+
+    <footer>
+      <p>© 2026 ESSORELEGANT VENTURES LLC. All rights reserved.</p>
+      <p>KNR RepLog · Your workout. Your progress.</p>
+    </footer>
+
+  </main>
+</body>
 </html>
